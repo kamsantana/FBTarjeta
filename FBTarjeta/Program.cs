@@ -5,7 +5,7 @@ using System.Text.Json.Serialization; // <- Añade este using
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1. SERVICES,
+// 1. SERVICES
 // CONFIGURA JSON PARA USAR PASCALCASE
 builder.Services.AddControllersWithViews()
 	.AddJsonOptions(options =>
